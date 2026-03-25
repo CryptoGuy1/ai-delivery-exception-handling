@@ -1,0 +1,19 @@
+# API credentials - never commit
+config.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ChromaDB local storage
+chroma/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.venv/
